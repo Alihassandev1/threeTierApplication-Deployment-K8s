@@ -1,0 +1,11 @@
+kind: ConfigMap
+apiVersion: v1
+metadata:
+  name: app-config
+  namespace: ecommerce
+data:
+  # Simple key-value pairs
+  APP_ENV: "ecommerce-application"
+  DB_HOST: "postgres"
+  DB_PORT: "5432"
+  APP_MESSAGE: "Welcome to the E-commerce application!"
