@@ -1,0 +1,14 @@
+kind: LimitRange
+apiVersion: v1
+metadata:
+  name: limit-range
+  namespace: ecommerce
+spec:
+  limits:
+    - type: Container
+      default:  # Default resource limits for containers
+        cpu: "500m"
+        memory: "512Mi"
+      defaultRequest: # Default resource requests for containers
+        cpu: "100m"
+        memory: "128Mi"
